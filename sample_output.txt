@@ -1,0 +1,10 @@
+================================
+      SDR LOGIC SIMULATOR
+================================
+Modulation       : BPSK
+Original Bits    : 10110010
+Recovered Bits   : 10110010
+Noise Amplitude  : 0.00
+Received Power   : 1.0000
+Bit Errors       : 0
+================================
