@@ -1,0 +1,3 @@
+modulation=BPSK
+bits=10110010
+noise_amplitude=0.00
