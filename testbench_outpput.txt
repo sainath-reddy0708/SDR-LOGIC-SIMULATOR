@@ -1,0 +1,13 @@
+================================
+       SDR TEST RESULTS
+================================
+
+Test 1: BPSK Modulation       - PASSED
+Test 2: BPSK Demodulation     - PASSED
+Test 3: QPSK Modulation       - PASSED
+Test 4: QPSK Demodulation     - PASSED
+Test 5: Signal Power          - PASSED
+Test 6: Bit Error Calculation- PASSED
+Test 7: Noise Addition        - PASSED
+
+All SDR Simulator Tests Passed!
